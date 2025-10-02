@@ -1,0 +1,33 @@
+$session = New-Object Microsoft.PowerShell.Commands.WebRequestSession
+$session.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+$session.Cookies.Add((New-Object System.Net.Cookie("phpbb3_tim1_k", "", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_gid", "GA1.2.1595841839.1759404300", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("phpbb3_tim1_u", "166835", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("phpbb3_tim1_sid", "b6b4ba4999a492c38a7395c4346bc52d", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("cf_clearance", "OeNDNRaGZZZ5Wrq5vln.5LbSTQITQZwXAxr_iqTxdvU-1759405027-1.2.1.1-6wA.G2qyb9x0JjRiwYu2MuxF9jV0k32xLPM7r.X8n9B_mj_lMCosH2tnyxz9bTBpauIxelPyypd0.M6byO1068Z8D5l7Bx_DKG6SqPtkcjOsCcGSuYM0MmfnLnMxj9P6fsmiPjSwxL.UaS9ZwW0sDTSZizZUagbUdhXoniUBEf3GzyAnXn9M9uplR4goZhfn5gi.aSAcjuHNrSGJjgr8x8cCqfR9maRlh7MZRdLMIRLVZztlLYMubjlIW3kHq3IB", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_gat_gtag_UA_57849200_1", "1", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_ga_G14C6Y2SRJ", "GS2.1.s1759404299`$o1`$g1`$t1759405358`$j30`$l0`$h0", "/", ".imvumafias.org")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_ga", "GA1.2.862598081.1759404300", "/", ".imvumafias.org")))
+Invoke-WebRequest -UseBasicParsing -Uri "https://www.imvumafias.org/community/ucp.php?i=pm&mode=view&f=0&p=571739" `
+-WebSession $session `
+-Headers @{
+"Accept"="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+  "Accept-Encoding"="gzip, deflate, br, zstd"
+  "Accept-Language"="en-US,en;q=0.9"
+  "Cache-Control"="max-age=0"
+  "Referer"="https://www.imvumafias.org/community/ucp.php?i=pm&folder=unreadbox"
+  "Sec-Fetch-Dest"="document"
+  "Sec-Fetch-Mode"="navigate"
+  "Sec-Fetch-Site"="same-origin"
+  "Sec-Fetch-User"="?1"
+  "Upgrade-Insecure-Requests"="1"
+  "sec-ch-ua"="`"Chromium`";v=`"140`", `"Not=A?Brand`";v=`"24`", `"Google Chrome`";v=`"140`""
+  "sec-ch-ua-arch"="`"x86`""
+  "sec-ch-ua-bitness"="`"64`""
+  "sec-ch-ua-full-version"="`"140.0.7339.210`""
+  "sec-ch-ua-full-version-list"="`"Chromium`";v=`"140.0.7339.210`", `"Not=A?Brand`";v=`"24.0.0.0`", `"Google Chrome`";v=`"140.0.7339.210`""
+  "sec-ch-ua-mobile"="?0"
+  "sec-ch-ua-model"="`"`""
+  "sec-ch-ua-platform"="`"Windows`""
+  "sec-ch-ua-platform-version"="`"10.0.0`""
+}
